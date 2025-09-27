@@ -1,0 +1,26 @@
+.header{
+
+}
+
+.header-logo{
+    img{
+        width: 100px;
+        height: 100px;
+        object-fit: cover;
+        margin: 6px;
+        padding: 10px;
+    }
+}
+
+nav a{
+    text-decoration: none;
+    background-color: aqua;
+    margin: 6px;
+    padding: 10px;
+}
+
+.header-nav
+
+.main img{
+    width: 100%;
+}
